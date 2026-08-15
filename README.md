@@ -33,7 +33,7 @@ Proyek ini merupakan tugas akhir (skripsi) di bidang computer vision terapan unt
 
 | Menu Utama | Deteksi Kamera | Struk |
 |---|---|---|
-| <img width="575" height="1280" alt="WhatsApp Image 2026-07-09 at 15 27 38" src="https://github.com/user-attachments/assets/363cd950-eac6-4c1c-9516-d180a3896480" /> | <img width="575" height="1280" alt="WhatsApp Image 2026-07-09 at 15 27 39" src="https://github.com/user-attachments/assets/c99d9691-1fec-48be-8945-23fdf0640b58" /> | <img width="575" height="1280" alt="WhatsApp Image 2026-07-09 at 15 27 40" src="https://github.com/user-attachments/assets/60aac364-e0d5-427b-a971-b6ca041c26a5" /> |
+| <img width="300" alt="WhatsApp Image 2026-07-09 at 15 27 38" src="https://github.com/user-attachments/assets/363cd950-eac6-4c1c-9516-d180a3896480" /> | <img width="300" alt="WhatsApp Image 2026-07-09 at 15 27 39" src="https://github.com/user-attachments/assets/c99d9691-1fec-48be-8945-23fdf0640b58" /> | <img width="300" alt="WhatsApp Image 2026-07-09 at 15 27 40" src="https://github.com/user-attachments/assets/60aac364-e0d5-427b-a971-b6ca041c26a5" /> |
 
 ## 🔗 Integrasi Backend
 
